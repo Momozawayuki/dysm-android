@@ -1,0 +1,8 @@
+{
+  "version": "v0.2.5",
+  "versionCode": 16,
+  "url": "https://raw.githubusercontent.com/Momozawayuki/dysm-android/main/DYSM-android_v0.2.5.apk",
+  "sha256": "eea26ac724d48b27984f18de4879f6748b23bb51647a05fb2690fd656269ec6d",
+  "size": 172896,
+  "notes": "· 检查更新改成双源：GitHub 优先、Gitee 兜底，一个源连不上自动换另一个\n· 下载安装包同样双源，主地址 404 或超时会换另一头再下，校验不变"
+}
