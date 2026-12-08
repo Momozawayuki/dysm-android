@@ -1,8 +1,8 @@
-{
-  "version": "v0.2.5",
-  "versionCode": 16,
-  "url": "https://raw.githubusercontent.com/Momozawayuki/dysm-android/main/DYSM-android_v0.2.5.apk",
-  "sha256": "eea26ac724d48b27984f18de4879f6748b23bb51647a05fb2690fd656269ec6d",
-  "size": 172896,
-  "notes": "· 检查更新改成双源：GitHub 优先、Gitee 兜底，一个源连不上自动换另一个\n· 下载安装包同样双源，主地址 404 或超时会换另一头再下，校验不变"
+﻿{
+    "version":  "v0.2.32",
+    "versionCode":  43,
+    "url":  "https://raw.githubusercontent.com/Momozawayuki/dysm-android/main/DYSM-android_v0.2.32.apk",
+    "sha256":  "7437bafb8dfab2ebf7e141829dea403ad7624dba7a72fdc6689610f24109cd27",
+    "size":  214051,
+    "notes":  "· 本版与 PC 端 v0.63.47 同批发版：首页图标（B站 / OOPZ / 企鹅）、档位配色、更新说明按版本分块展示已同步\n· 版本 v0.2.32（versionCode 43），签名沿用原 keystore，可直接覆盖安装"
 }
